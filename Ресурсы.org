@@ -1,4 +1,4 @@
-*** Туториалы
+*** Туториалы непосредственно по Corewar
 
 1. [[https://github.com/VBrazhnik/Corewar/wiki][Бражник]] - всё на русском, написано очень подробно, и прямо по нашей непосредственной задаче
 
@@ -9,3 +9,19 @@
 4. [[https://crypto.stanford.edu/~blynn/play/redcode.html][Интерактивный тестер для ботов]]
 
 *** Видео с проверок
+
+1. fcatina и slisandr проверяют команду ldonnor-: [[https://yadi.sk/i/vRz1aYV91m5gcw][1]], [[https://yadi.sk/i/R6kJEXX0OamZHg][2]], [[https://yadi.sk/i/mr98WqanWo7n3g][3]], [[https://yadi.sk/i/ykJ1YLaxMDustw][4]], [[https://yadi.sk/i/REzEr0jQD7JnnA][5]]
+
+*** Работа с гитом
+
+1. [[https://www.youtube.com/watch?v=2sjqTHE0zok&t=2891s][Лекция по гиту]] - 1,5 часа, American Cambridge, очень полезная
+
+2. [[https://learngitbranching.js.org/][Learn Git branching]] - хороший интерактивный ресурс для знакомства с основными командами
+
+*** Unit-tests
+
+1. [[https://youtu.be/CB7vnoXI0pE][Coding Train]] - парень очень бодро объясняет, что такое continuous integration; у него - на примере javascript, jest (тесты) и circleci,  у нас будет Си, ceedling (тесты) и github actions; 3-4 ролика, на английском
+
+2. [[http://butunclebob.com/ArticleS.UncleBob.TheThreeRulesOfTdd][3 правила TDD от Uncle Bob]] - небольшая статья, на английском; очень хорошо расписаны преимущества TDD (test-driven development)
+
+3. [[реезыЖ..учуксшыьюшщ.ьн.екфслы.с][Exercism (C track)]] - стоит выполнить парочку заданий, чтобы посмотреть, как у них настраено тестирование для Си; мы будем использовать ту же систему (unity), только в составе фреймворка (ceedling), потому что у нас достаточно крупный проект
